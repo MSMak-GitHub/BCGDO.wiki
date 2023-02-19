@@ -14,4 +14,4 @@ Fill in all required fields here.
 
 Click on **"Go"**.
 
-## **Everything!** *Now go to your site with the GDPS Panel and enter your nickname and password.*
+## **Everything!** *Now go to the GDPS panel and enter your username and password there.*
